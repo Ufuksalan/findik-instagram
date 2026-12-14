@@ -1,62 +1,130 @@
 [
-  {
-    "image": "images/01.jpg",
-    "caption": "Tamek vişne ve şeftali nektarı, 200 ml pratik kutularda 🧃 Hubermart'ta! #tamek #meyvesuyu #hubermart"
-  },
-  {
-    "image": "images/02.jpg",
-    "caption": "Tamek 1 litre vişne nektarı ve karışık meyve nektarı 🍒🍑 Hubermart'ta sizi bekliyor. #tamek #vişne #hubermart"
-  },
-  {
-    "image": "images/03.jpg",
-    "caption": "Orlando asma yaprağı (454 g) 🍃 Sarmalık yaprak Hubermart'ta. #asmayaprağı #sarma #hubermart"
-  },
-  {
-    "image": "images/04.jpg",
-    "caption": "Ülker çay bisküvisi, 1 kg ☕ Çayın yanına en güzel eşlikçi. #ülker #çaybisküvisi #hubermart"
-  },
-  {
-    "image": "images/05.jpg",
-    "caption": "Ferrero Rocher fındıklı çikolata, 150 g ve 300 g kutularda 🍫 Hediyelik ve ikram için. #ferrerorocher #fındık #hubermart"
-  },
-  {
-    "image": "images/06.jpg",
-    "caption": "Kurukahveci Mehmet Efendi Türk kahvesi, 500 g ☕ Hubermart'ta! #türkkahvesi #kurukahveci #hubermart"
-  },
-  {
-    "image": "images/07.jpg",
-    "caption": "Reis Osmancık pirinç, 1 kg 🍚 Uzun taneli pirinç Hubermart'ta. #reis #pirinç #hubermart"
-  },
-  {
-    "image": "images/08.jpg",
-    "caption": "Reis Baldo pirinç, 2,5 kg 🍚 Geniş aile paketi Hubermart'ta. #reis #baldo #pirinç #hubermart"
-  },
-  {
-    "image": "images/09.jpg",
-    "caption": "Reis Jasmine kokulu pirinç, 1 kg 🍚 Hubermart'ta! #reis #jasmin #pirinç #hubermart"
-  },
-  {
-    "image": "images/10.jpg",
-    "caption": "Reis Firik Bulgur, 1 kg 🌾 Pilavlık ve çorbalık firik bulgur Hubermart'ta. #reis #firikbulgur #hubermart"
-  },
-  {
-    "image": "images/11.jpg",
-    "caption": "Marmarabirlik Gold doğal salamura siyah zeytin 🫒 Kahvaltının vazgeçilmezi, Hubermart'ta! #marmarabirlik #zeytin #hubermart"
-  },
-  {
-    "image": "images/12.jpg",
-    "caption": "Marmarabirlik Kuru Sele zeytin, 800 g 🫒 Katkısız doğal kuru siyah zeytin. #marmarabirlik #kurusele #hubermart"
-  },
-  {
-    "image": "images/13.jpg",
-    "caption": "Dardanel zeytinyağlı ton balığı fileto 🐟 Pratik, doyurucu. Hubermart'ta! #dardanel #tonbalığı #hubermart"
-  },
-  {
-    "image": "images/14.jpg",
-    "caption": "Dardanel light ton balığı, ayçiçek yağlı 🐟 Salata ve sandviçler için. #dardanel #ton #hubermart"
-  },
-  {
-    "image": "images/15.jpg",
-    "caption": "Ahmad Tea Earl Grey, 500 g teneke kutuda 🫖 Çay saati Hubermart'ta. #ahmadtea #earlgrey #çay #hubermart"
-  }
+ {
+  "image": "images/01.jpg",
+  "caption": "Ayçiçek yağı çeşitleri Huber Mart'ta! Moda, Sırma ve Marmia bidonları rafta. 🌻\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#ayçiçekyağı #hubermart #hubermartsupermarket"
+ },
+ {
+  "image": "images/02.jpg",
+  "caption": "Sheikh helal salam çeşitleri: Beef, Musulmanskaya ve Tashkentskaya. 🥩\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#salam #helal #sheikh #hubermart"
+ },
+ {
+  "image": "images/03.jpg",
+  "caption": "Sheikh salam ve cervelat çeşitleri 1 lb'lık paketlerde. Hepsi helal. ✅\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#cervelat #salam #helal #hubermart"
+ },
+ {
+  "image": "images/04.jpg",
+  "caption": "Özbekistan Harezm pirinçleri ve Mahmood Basmati Huber Mart'ta. 🍚\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#pirinç #basmati #hubermart #hubermartsupermarket"
+ },
+ {
+  "image": "images/05.jpg",
+  "caption": "Sıcak sıcak samsa, buluchka ve perashki. 🥐 Hamur işlerimizi denemeden geçmeyin.\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#samsa #hamurişleri #perashki #hubermart"
+ },
+ {
+  "image": "images/06.jpg",
+  "caption": "Milka çikolata çeşitleri Huber Mart'ta! Oreo, Tuc, fındıklı ve daha fazlası. 🍫\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#milka #çikolata #hubermart"
+ },
+ {
+  "image": "images/07.jpg",
+  "caption": "Milka çeşitleri: Cherry Creme, Chips Ahoy, Milkinis ve daha fazlası. 🐄💜\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#milka #çikolata #hubermart"
+ },
+ {
+  "image": "images/08.jpg",
+  "caption": "Milka Biscoff, Choco Cookie, Caramel, Yoghurt ve White Chocolate rafta. 🍫\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#milka #biscoff #hubermart"
+ },
+ {
+  "image": "images/09.jpg",
+  "caption": "Tam yağlı süt: Great Value ve Amish Country Dairy. 🥛\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#süt #tamyağlısüt #hubermart"
+ },
+ {
+  "image": "images/10.jpg",
+  "caption": "Ayran, 1 galonluk ailelik boy! Merve, Karoun ve ARZ. 🥛\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#ayran #hubermart #hubermartsupermarket"
+ },
+ {
+  "image": "images/11.jpg",
+  "caption": "Şişe ayran çeşitleri: Merve, İçim, Karoun, ARZ ve 2Life Dogh. Naneli olanları da var. 🌿\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#ayran #naneliayran #hubermart"
+ },
+ {
+  "image": "images/12.jpg",
+  "caption": "Labne ve sürülebilir peynir çeşitleri: Ülker, İçim, Yörüksüt, Sütaş ve Svalya. 🧀\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#labne #peynir #kahvaltı #hubermart"
+ },
+ {
+  "image": "images/13.jpg",
+  "caption": "Nordex Piknik beyaz peynir, 800 g. Kahvaltı sofralarının vazgeçilmezi. 🧀\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#beyazpeynir #nordex #kahvaltı #hubermart"
+ },
+ {
+  "image": "images/14.jpg",
+  "caption": "30'lu yumurta viyolleri, beyaz ve kahverengi seçenekleriyle. 🥚\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#yumurta #hubermart #hubermartsupermarket"
+ },
+ {
+  "image": "images/15.jpg",
+  "caption": "Ev yapımı Chechil peyniri Huber Mart'ta. 🧀\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#chechil #evyapımı #peynir #hubermart"
+ },
+ {
+  "image": "images/16.jpg",
+  "caption": "Ev yapımı yoğurt, taze ve kıvamlı. 🥣\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#yoğurt #evyapımı #hubermart"
+ },
+ {
+  "image": "images/17.jpg",
+  "caption": "Erbil Kurdish Yogurt: Original, Plain ve Smoked Flavor. 🥣\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#erbil #yoğurt #hubermart"
+ },
+ {
+  "image": "images/18.jpg",
+  "caption": "Süzme yoğurt çeşitleri: Yörüksüt ve Moda. Dip ve kahvaltı için ideal. 🥣\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#süzmeyoğurt #yörüksüt #hubermart"
+ },
+ {
+  "image": "images/19.jpg",
+  "caption": "Yörüksüt doğal yoğurt, 500 gr, 750 gr ve 1250 gr boylarında. 🥛\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#yörüksüt #yoğurt #hubermart"
+ },
+ {
+  "image": "images/20.jpg",
+  "caption": "Deen Halal hindi sosis, 3 lb'lık ailelik paket. 🌭\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#hindisosis #helal #deenhalal #hubermart"
+ },
+ {
+  "image": "images/21.jpg",
+  "caption": "Beypazarı Karakoca doğal maden suyu, 6'lı paket. 💧\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#beypazarı #madensuyu #hubermart"
+ },
+ {
+  "image": "images/22.jpg",
+  "caption": "Huber Mart taze meyve sebze reyonu: domates çeşitleri. 🍅\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#domates #tazesebze #hubermart #freshproduce"
+ },
+ {
+  "image": "images/23.jpg",
+  "caption": "Taze limon, pancar, sarımsak ve lahana. 🍋\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#limon #sarımsak #lahana #freshproduce #hubermart"
+ },
+ {
+  "image": "images/24.jpg",
+  "caption": "Taze salatalık çeşitleri: mini ve English. 🥒\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#salatalık #tazesebze #hubermart"
+ },
+ {
+  "image": "images/25.jpg",
+  "caption": "Taze maydanoz, kişniş, yeşil soğan ve dereotu. 🌿\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#maydanoz #dereotu #yeşilsoğan #hubermart"
+ },
+ {
+  "image": "images/26.jpg",
+  "caption": "Havuç ve patates Huber Mart'ta. 🥕🥔\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#havuç #patates #freshproduce #hubermart"
+ },
+ {
+  "image": "images/27.jpg",
+  "caption": "Taze dana kıyma. 🥩 Kasap reyonumuzdan.\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#danakıyma #kasap #helal #hubermart"
+ },
+ {
+  "image": "images/28.jpg",
+  "caption": "Dana incik, yemeklik ve çorbalık. 🥩\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#danaincik #kasap #helal #hubermart"
+ },
+ {
+  "image": "images/29.jpg",
+  "caption": "Kemikli New York steak. 🥩\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#steak #newyorksteak #kasap #hubermart"
+ },
+ {
+  "image": "images/30.jpg",
+  "caption": "Kemikli antrikot (bone-in ribeye). 🥩\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#antrikot #ribeye #kasap #hubermart"
+ },
+ {
+  "image": "images/31.jpg",
+  "caption": "Uludağ Premium maden suyu, 6'lı paket. 💙\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#uludağ #madensuyu #hubermart"
+ },
+ {
+  "image": "images/32.jpg",
+  "caption": "Pazara özel: Baker's Roses çok amaçlı un, 20 kg. Pazar günü fırsatı! 🌾\n\n📍 6640 Brandt Pike, Huber Heights, OH 45424\n@hubermartsupermarket\n\n#un #bakersroses #pazarfırsatı #hubermart"
+ }
 ]
