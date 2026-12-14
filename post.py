@@ -10,17 +10,22 @@ import urllib.request
 API = "https://graph.facebook.com/v21.0"
 
 
-def call(url, data=None, tries=3):
+def call(url, data=None):
     body = urllib.parse.urlencode(data).encode() if data else None
-    for i in range(tries):
+    with urllib.request.urlopen(urllib.request.Request(url, data=body)) as r:
+        return json.load(r)
+
+
+def try_call(label, url, data):
+    for i in range(2):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=body)) as r:
-                return json.load(r)
+            res = call(url, data)
+            print("TAMAM:", label)
+            return res
         except urllib.error.HTTPError as e:
-            print("HATA", e.code, e.read().decode("utf-8", "replace"))
-            if e.code < 500 or i == tries - 1:
-                raise
-            time.sleep(10)
+            print("HATA", label, e.code, e.read().decode("utf-8", "replace"))
+            time.sleep(5)
+    return None
 
 
 def main():
@@ -32,17 +37,33 @@ def main():
     branch = os.environ.get("GITHUB_REF_NAME", "main")
     image_url = f"https://raw.githubusercontent.com/{repo}/{branch}/{post['image']}"
     print("Görsel:", image_url)
+    try:
+        with urllib.request.urlopen(image_url) as r:
+            data = r.read()
+            print("Görsel kontrol:", r.status, r.headers.get("Content-Type"), len(data), "bayt")
+    except Exception as e:
+        print("Görsel açılamadı:", e)
 
     uid = os.environ["IG_USER_ID"]
     token = os.environ["IG_ACCESS_TOKEN"]
+    caption = post["caption"]
 
-    container = call(f"{API}/{uid}/media", {
-        "image_url": image_url,
-        "caption": post["caption"],
-        "access_token": token,
-    })
+    container = None
+    for label, cap in (("tam yazı", caption),
+                       ("kısa yazı", caption.split("\n\n")[0]),
+                       ("yazısız", None)):
+        params = {"image_url": image_url, "access_token": token}
+        if cap:
+            params["caption"] = cap
+        container = try_call(label, f"{API}/{uid}/media", params)
+        if container:
+            break
+    if not container:
+        raise SystemExit("Gönderi oluşturulamadı")
+
     for _ in range(10):
         st = call(f"{API}/{container['id']}?fields=status_code&access_token={token}")
+        print("Durum:", st)
         if st.get("status_code") in ("FINISHED", None):
             break
         time.sleep(3)
