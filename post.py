@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-API = "https://graph.facebook.com/v21.0"
+HOST = "https://graph.facebook.com"
 
 
 def call(url, data=None):
@@ -16,15 +16,15 @@ def call(url, data=None):
         return json.load(r)
 
 
-def try_call(label, url, data):
-    for i in range(2):
-        try:
-            res = call(url, data)
-            print("TAMAM:", label)
-            return res
-        except urllib.error.HTTPError as e:
-            print("HATA", label, e.code, e.read().decode("utf-8", "replace"))
-            time.sleep(5)
+def safe(label, url, data=None):
+    try:
+        res = call(url, data)
+        print("TAMAM:", label, json.dumps(res, ensure_ascii=False)[:400])
+        return res
+    except urllib.error.HTTPError as e:
+        print("HATA:", label, e.code, e.read().decode("utf-8", "replace")[:400])
+    except Exception as e:
+        print("HATA:", label, e)
     return None
 
 
@@ -35,43 +35,46 @@ def main():
 
     repo = os.environ["GITHUB_REPOSITORY"]
     branch = os.environ.get("GITHUB_REF_NAME", "main")
-    image_url = f"https://raw.githubusercontent.com/{repo}/{branch}/{post['image']}"
-    print("Görsel:", image_url)
-    try:
-        with urllib.request.urlopen(image_url) as r:
-            data = r.read()
-            print("Görsel kontrol:", r.status, r.headers.get("Content-Type"), len(data), "bayt")
-    except Exception as e:
-        print("Görsel açılamadı:", e)
-
+    base = f"https://raw.githubusercontent.com/{repo}/{branch}/"
     uid = os.environ["IG_USER_ID"]
     token = os.environ["IG_ACCESS_TOKEN"]
-    caption = post["caption"]
+    t = urllib.parse.quote(token)
 
+    # Tanı bilgisi
+    safe("hesap", f"{HOST}/v21.0/{uid}?fields=username,media_count&access_token={t}")
+    safe("kota", f"{HOST}/v21.0/{uid}/content_publishing_limit?fields=config,quota_usage&access_token={t}")
+    safe("izinler", f"{HOST}/v21.0/me/permissions?access_token={t}")
+
+    # Farklı API sürümleri ve görsellerle dene
+    tries = [
+        ("v21 bu görsel", "v21.0", post["image"], post["caption"]),
+        ("v23 bu görsel", "v23.0", post["image"], post["caption"]),
+        ("v21 01.jpg yazısız", "v21.0", "images/01.jpg", None),
+        ("v23 01.jpg yazısız", "v23.0", "images/01.jpg", None),
+    ]
     container = None
-    for label, cap in (("tam yazı", caption),
-                       ("kısa yazı", caption.split("\n\n")[0]),
-                       ("yazısız", None)):
-        params = {"image_url": image_url, "access_token": token}
+    for label, ver, img, cap in tries:
+        params = {"image_url": base + img, "access_token": token}
         if cap:
             params["caption"] = cap
-        container = try_call(label, f"{API}/{uid}/media", params)
+        container = safe(label, f"{HOST}/{ver}/{uid}/media", params)
         if container:
+            api, used = ver, img
             break
     if not container:
         raise SystemExit("Gönderi oluşturulamadı")
 
     for _ in range(10):
-        st = call(f"{API}/{container['id']}?fields=status_code&access_token={token}")
+        st = call(f"{HOST}/{api}/{container['id']}?fields=status_code&access_token={t}")
         print("Durum:", st)
         if st.get("status_code") in ("FINISHED", None):
             break
         time.sleep(3)
-    result = call(f"{API}/{uid}/media_publish", {
+    result = call(f"{HOST}/{api}/{uid}/media_publish", {
         "creation_id": container["id"],
         "access_token": token,
     })
-    print("Paylaşıldı:", post["image"], result)
+    print("Paylaşıldı:", used, result)
 
 
 if __name__ == "__main__":
